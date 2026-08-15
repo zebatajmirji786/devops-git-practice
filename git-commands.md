@@ -151,3 +151,29 @@ What it does: Lists local and remote branches.
 
 Example:
 git branch -a
+
+---
+
+## Git Inspection Commands
+--------------------------
+### git log --oneline
+What it does: Shows commit history in a compact format.
+
+Example:
+git log --oneline
+
+---
+
+### git diff
+What it does: Shows unstaged changes in tracked files.
+
+Example:
+git diff
+
+---
+
+### git diff --cached
+What it does: Shows changes that are currently staged.
+
+Example:
+git diff --cached
