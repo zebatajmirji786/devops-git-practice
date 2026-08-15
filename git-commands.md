@@ -177,3 +177,36 @@ What it does: Shows changes that are currently staged.
 
 Example:
 git diff --cached
+
+
+## Git Branch Workflow
+------------------------
+
+```text
+main
+ |
+ | git checkout -b dev
+ ↓
+dev
+ |
+ | Make changes
+ | git add .
+ | git commit
+ ↓
+dev
+ |
+ | git switch main
+ | git merge dev
+ ↓
+main with dev changes
+
+
+## Typical Branch Workflow
+----------------------
+git branch
+git checkout -b dev
+git switch dev
+git add .
+git commit -m "Make changes on dev branch"
+git switch main
+git merge dev
