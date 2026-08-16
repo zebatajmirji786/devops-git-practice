@@ -210,3 +210,13 @@ git add .
 git commit -m "Make changes on dev branch"
 git switch main
 git merge dev
+
+
+## Branching Commands
+--------------------
+
+### git branch
+Lists all local branches and shows the current branch.
+
+
+git branch
