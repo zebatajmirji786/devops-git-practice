@@ -213,10 +213,82 @@ git merge dev
 
 
 ## Branching Commands
---------------------
 
 ### git branch
-Lists all local branches and shows the current branch.
+**What it does:** Lists all local branches and shows the current branch.
 
-
+**Example:**
 git branch
+
+---
+
+### git branch <branch-name>
+**What it does:** Creates a new branch without switching to it.
+
+**Example:**
+git branch feature-1
+
+---
+
+### git checkout -b <branch-name>
+**What it does:** Creates a new branch and switches to it.
+
+**Example:**
+git checkout -b feature-1
+
+---
+
+### git checkout <branch-name>
+**What it does:** Switches to an existing branch.
+
+**Example:**
+git checkout main
+
+---
+
+### git switch <branch-name>
+**What it does:** Switches to an existing branch.
+
+**Example:**
+git switch feature-1
+
+---
+
+### git switch -c <branch-name>
+**What it does:** Creates a new branch and switches to it in one command.
+
+**Example:**
+git switch -c feature-2
+
+---
+
+### git merge <branch-name>
+**What it does:** Merges another branch into the current branch.
+
+**Example:**
+git switch main
+git merge feature-1
+
+---
+
+### git branch -d <branch-name>
+**What it does:** Deletes a local branch that has already been merged.
+
+**Example:**
+git branch -d feature-2
+
+---
+
+### git branch -D <branch-name>
+**What it does:** Force deletes a local branch even if it has not been merged.
+
+**Example:**
+git branch -D feature-2
+
+---
+
+### git log --oneline --all --graph
+**What it does:** Shows the commit history of all branches in a compact graphical format.
+
+**Example:**
+git log --oneline --all --graph
