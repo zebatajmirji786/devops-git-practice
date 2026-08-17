@@ -182,7 +182,7 @@ git diff --cached
 ## Git Branch Workflow
 ------------------------
 
-```text
+
 main
  |
  | git checkout -b dev
@@ -285,7 +285,11 @@ git branch -d feature-2
 **Example:**
 git branch -D feature-2
 
----
+-------------
+
+## GitHub Practice
+
+This change was made directly on GitHub and pulled to my local repository.
 
 ### git log --oneline --all --graph
 **What it does:** Shows the commit history of all branches in a compact graphical format.
