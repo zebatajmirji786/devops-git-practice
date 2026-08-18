@@ -296,3 +296,148 @@ This change was made directly on GitHub and pulled to my local repository.
 
 **Example:**
 git log --oneline --all --graph
+
+---
+
+## Branching Commands
+
+### git branch
+**What it does:** Lists all local branches and shows the current branch.
+
+**Example:**
+git branch
+
+### git branch <branch-name>
+**What it does:** Creates a new branch without switching to it.
+
+**Example:**
+git branch feature-1
+
+### git checkout -b <branch-name>
+**What it does:** Creates a new branch and switches to it.
+
+**Example:**
+git checkout -b feature-1
+
+### git checkout <branch-name>
+**What it does:** Switches to an existing branch.
+
+**Example:**
+git checkout main
+
+### git switch <branch-name>
+**What it does:** Switches to an existing branch.
+
+**Example:**
+git switch feature-1
+
+### git switch -c <branch-name>
+**What it does:** Creates a new branch and switches to it in one command.
+
+**Example:**
+git switch -c feature-2
+
+### git merge <branch-name>
+**What it does:** Merges another branch into the current branch.
+
+**Example:**
+git switch main
+git merge feature-1
+
+### git branch -d <branch-name>
+**What it does:** Deletes a local branch that has been merged.
+
+**Example:**
+git branch -d feature-2
+
+### git log --oneline --all --graph
+**What it does:** Shows the commit history of all branches in a compact graph.
+
+**Example:**
+git log --oneline --all --graph
+
+---------------------
+
+## GitHub & Remote Commands
+
+### git remote -v
+**What it does:** Shows the remote repositories connected to the local repository.
+
+**Example:**
+git remote -v
+
+### git remote add origin <URL>
+**What it does:** Connects the local repository to a remote GitHub repository.
+
+**Example:**
+git remote add origin git@github.com:username/repository.git
+
+### git remote set-url origin <URL>
+**What it does:** Changes the URL of an existing remote repository.
+
+**Example:**
+git remote set-url origin git@github.com:username/repository.git
+
+### git push origin main
+**What it does:** Pushes the local main branch to the GitHub remote.
+
+**Example:**
+git push origin main
+
+### git push -u origin main
+**What it does:** Pushes the main branch and sets origin/main as its upstream tracking branch.
+
+**Example:**
+git push -u origin main
+
+### git push -u origin <branch-name>
+**What it does:** Pushes a new local branch to GitHub and sets its upstream tracking branch.
+
+**Example:**
+git push -u origin feature-1
+
+### git fetch
+**What it does:** Downloads changes from the remote repository without merging them.
+
+**Example:**
+git fetch origin
+
+### git pull
+**What it does:** Downloads remote changes and merges them into the current branch.
+
+**Example:**
+git pull origin main
+
+### git clone <URL>
+**What it does:** Copies a remote GitHub repository to your local machine with its history.
+
+**Example:**
+git clone git@github.com:username/repository.git
+
+---------------
+
+## Forking Commands
+
+### git remote add upstream <URL>
+**What it does:** Adds the original repository as an upstream remote after forking.
+
+**Example:**
+git remote add upstream git@github.com:original-owner/repository.git
+
+### git fetch upstream
+**What it does:** Downloads the latest changes from the original repository without merging them.
+
+**Example:**
+git fetch upstream
+
+### git merge upstream/main
+**What it does:** Merges the latest main branch from the original repository into the local main branch.
+
+**Example:**
+git merge upstream/main
+
+### git push origin main
+**What it does:** Pushes the updated local main branch to your GitHub fork.
+
+**Example:**
+git push origin main
