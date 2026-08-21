@@ -164,6 +164,14 @@ git log --oneline
 
 ---
 
+### git log --online --decorate --graph -all -n
+what it does: text-based visual tree of the last n commits across all branches
+
+Example :
+git log --oneline --decorate --graph -all -5
+
+---
+
 ### git diff
 What it does: Shows unstaged changes in tracked files.
 
