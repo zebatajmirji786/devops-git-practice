@@ -449,3 +449,197 @@ git merge upstream/main
 
 **Example:**
 git push origin main
+
+
+Day 24 – Advanced Git Commands
+
+Git Merge
+
+git merge <branch>
+
+What it does: Merges another branch into the current branch.
+
+Example:
+
+git merge feature-login
+
+git merge --no-ff <branch>
+
+What it does: Forces Git to create a merge commit even when a fast-forward merge is possible.
+
+Example:
+
+git merge --no-ff feature-login
+
+git merge --squash <branch>
+
+What it does: Combines all changes from a branch into the current branch without automatically creating a commit.
+
+Example:
+
+git merge --squash feature-profile
+git commit -m "Add user profile feature"
+
+git merge --abort
+
+What it does: Cancels an ongoing merge and returns to the state before the merge.
+
+Example:
+
+git merge --abort
+
+Git Rebase
+
+git rebase <branch>
+
+What it does: Replays the current branch's commits on top of another branch.
+
+Example:
+
+git rebase main
+
+Git Stash
+
+git stash
+
+What it does: Temporarily saves tracked uncommitted changes and cleans the working directory.
+
+Example:
+
+git stash
+
+git stash -u
+
+What it does: Temporarily saves both tracked and untracked changes.
+
+Example:
+
+git stash -u
+
+git stash list
+
+What it does: Displays all saved stashes.
+
+Example:
+
+git stash list
+
+git stash pop
+
+What it does: Applies the latest stash and removes it from the stash list.
+
+Example:
+
+git stash pop
+
+git stash apply
+
+What it does: Applies the latest stash but keeps it in the stash list.
+
+Example:
+
+git stash apply
+
+git stash apply stash@{1}
+
+What it does: Applies a specific stash while keeping it in the stash list.
+
+Example:
+
+git stash apply stash@{1}
+
+git stash clear
+
+What it does: Deletes all saved stashes.
+
+Example:
+
+git stash clear
+
+Git Cherry-Pick
+
+git cherry-pick <commit-id>
+
+What it does: Applies the changes from a specific commit to the current branch and creates a new commit.
+
+Example:
+
+git cherry-pick a1b2c3d
+
+git cherry-pick --continue
+
+What it does: Continues a cherry-pick after resolving a conflict.
+
+Example:
+
+git cherry-pick --continue
+
+git cherry-pick --abort
+
+What it does: Cancels an ongoing cherry-pick and returns to the previous state.
+
+Example:
+
+git cherry-pick --abort
+
+Merge Conflict
+
+git status
+
+What it does: Shows which files have conflicts during a merge.
+
+Example:
+
+git status
+
+git add <file>
+
+What it does: Marks a resolved conflict as resolved.
+
+Example:
+
+git add conflict.txt
+
+git commit
+
+What it does: Completes the merge after resolving and staging all conflicts.
+
+Example:
+
+git commit -m "Resolve merge conflict"
+
+Git History
+
+git log --oneline
+
+What it does: Shows commit history in a short one-line format.
+
+Example:
+
+git log --oneline
+
+git log --oneline --graph --decorate --all
+
+What it does: Shows the complete commit and branch history in a compact graphical format.
+
+Example:
+
+git log --oneline --graph --decorate --all
+
+Git Diff
+
+git diff
+
+What it does: Shows changes that have not yet been staged.
+
+Example:
+
+git diff
+
+git diff --cached
+
+What it does: Shows changes that are currently staged for commit.
+
+Example:
+
+git diff --cached
